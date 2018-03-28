@@ -1,5 +1,5 @@
 Welcome to the offline-uscitizenship-flashcards wiki!
-I, rob4abcba, cloned the project offline-uscitizenship-flashcards from tanyagupta
+I, rob4abcba, cloned the project offline-uscitizenship-flashcards from tanyagupta.
 I hope to either contribute to her project or create my own Mandarin Chinese flashcards based off her US citizenship flashcards as a starting point.
 About this app 
 tanyagupta edited this page 3 days ago · 5 revisions
